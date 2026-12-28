@@ -1,0 +1,9 @@
+.env*
+*.db*
+*.sqlite*
+*.log
+node_modules/
+coverage/
+bin/
+obj/
+.vs/
