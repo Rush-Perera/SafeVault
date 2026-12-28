@@ -1,0 +1,19 @@
+✔ Username validation rejects punctuation and invalid lengths (16.241369ms)
+✔ Email validation and password length are enforced server side (4.884723ms)
+✔ Bound values stay data and case-insensitive uniqueness is enforced (1887.075328ms)
+✔ Password hashes use independent salts and no plaintext column (1158.123773ms)
+✔ Incorrect login and unknown user fail identically (1449.613739ms)
+✔ Client role requests are ignored and promotion invalidates sessions (1388.447805ms)
+✔ Expiry and logout revoke access (1575.800235ms)
+✔ HTTP sign-in, session cookie restrictions, admin policy and logout (1267.44434ms)
+✔ Origin, content type and request size controls (47.433274ms)
+✔ UI uses text output, restrictive CSP and non-cacheable responses (12.290229ms)
+✔ Database lookups bind untrusted values (0.782113ms)
+ℹ tests 11
+ℹ suites 0
+ℹ pass 11
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 9308.071425
